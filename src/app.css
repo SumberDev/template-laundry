@@ -1,0 +1,227 @@
+/*
+ * Token desain Bilasku (gaya Koral Laguna).
+ * QA membaca --color-primary* dan --color-accent*: hue OKLCH 190 sampai 300 (biru/ungu) DITOLAK.
+ * Primer = koral (hue 25), aksen = hijau laguna (hue 175).
+ */
+@import 'tailwindcss';
+@import '@fontsource-variable/urbanist';
+@import '@fontsource-variable/lexend';
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Lexend Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Urbanist Variable', ui-sans-serif, system-ui, sans-serif;
+
+	/* Primer: koral */
+	--color-primary-50: oklch(0.975 0.014 25);
+	--color-primary-100: oklch(0.948 0.034 25);
+	--color-primary-200: oklch(0.9 0.07 25);
+	--color-primary-300: oklch(0.83 0.115 25);
+	--color-primary-400: oklch(0.75 0.15 25);
+	--color-primary-500: oklch(0.68 0.17 25);
+	--color-primary-600: oklch(0.58 0.19 25);
+	--color-primary-700: oklch(0.5 0.17 25);
+	--color-primary-800: oklch(0.42 0.14 25);
+	--color-primary-900: oklch(0.36 0.11 25);
+	--color-primary-950: oklch(0.26 0.08 25);
+
+	/* Aksen: hijau laguna */
+	--color-accent-50: oklch(0.975 0.02 175);
+	--color-accent-100: oklch(0.95 0.04 175);
+	--color-accent-200: oklch(0.9 0.07 175);
+	--color-accent-300: oklch(0.84 0.1 175);
+	--color-accent-400: oklch(0.77 0.12 175);
+	--color-accent-500: oklch(0.7 0.12 175);
+	--color-accent-600: oklch(0.6 0.11 175);
+	--color-accent-700: oklch(0.51 0.095 175);
+	--color-accent-800: oklch(0.43 0.08 175);
+	--color-accent-900: oklch(0.37 0.065 175);
+	--color-accent-950: oklch(0.27 0.05 175);
+
+	--radius-card: 1rem;
+	--shadow-card: 0 1px 0 rgb(60 30 20 / 0.04);
+	--shadow-pop: 0 18px 40px -18px rgb(60 30 20 / 0.35);
+}
+
+/* Warna semantik: berubah otomatis di mode gelap. */
+:root {
+	--page: oklch(0.98 0.01 80);
+	--surface: oklch(0.995 0.005 80);
+	--surface-2: oklch(0.955 0.016 80);
+	--line: oklch(0.88 0.02 75);
+	--fg: oklch(0.25 0.035 40);
+	--muted: oklch(0.5 0.03 60);
+	--primary: oklch(0.54 0.19 25);
+	--primary-fg: oklch(0.99 0.01 80);
+	--primary-soft: oklch(0.955 0.03 25);
+	--primary-soft-fg: oklch(0.42 0.15 25);
+	--accent: var(--color-accent-500);
+	--accent-fg: oklch(0.22 0.045 175);
+	--accent-soft: oklch(0.945 0.04 175);
+	--accent-soft-fg: oklch(0.38 0.08 175);
+	--ring: var(--color-primary-500);
+	--ink: oklch(0.27 0.05 175);
+	--ink-fg: oklch(0.96 0.02 175);
+	--glow: oklch(0.54 0.19 25 / 0.45);
+
+	--ok-bg: oklch(0.95 0.05 155);
+	--ok-fg: oklch(0.37 0.1 155);
+	--warn-bg: oklch(0.95 0.08 85);
+	--warn-fg: oklch(0.4 0.09 65);
+	--bad-bg: oklch(0.945 0.04 12);
+	--bad-fg: oklch(0.44 0.17 12);
+	--bad-solid: oklch(0.5 0.19 15);
+	--info-bg: oklch(0.945 0.04 175);
+	--info-fg: oklch(0.38 0.08 175);
+}
+
+.dark {
+	--page: oklch(0.18 0.02 185);
+	--surface: oklch(0.225 0.022 185);
+	--surface-2: oklch(0.265 0.024 185);
+	--line: oklch(0.34 0.026 185);
+	--fg: oklch(0.96 0.012 80);
+	--muted: oklch(0.73 0.02 120);
+	--primary: oklch(0.74 0.15 25);
+	--primary-fg: oklch(0.22 0.05 25);
+	--primary-soft: oklch(0.32 0.07 25);
+	--primary-soft-fg: oklch(0.9 0.06 25);
+	--accent: var(--color-accent-400);
+	--accent-fg: oklch(0.2 0.04 175);
+	--accent-soft: oklch(0.3 0.05 175);
+	--accent-soft-fg: oklch(0.88 0.07 175);
+	--ring: var(--color-primary-400);
+	--ink: oklch(0.15 0.02 185);
+	--ink-fg: oklch(0.94 0.02 175);
+	--glow: oklch(0.74 0.15 25 / 0.35);
+
+	--ok-bg: oklch(0.31 0.06 155);
+	--ok-fg: oklch(0.86 0.11 155);
+	--warn-bg: oklch(0.34 0.06 85);
+	--warn-fg: oklch(0.88 0.1 85);
+	--bad-bg: oklch(0.33 0.08 12);
+	--bad-fg: oklch(0.86 0.1 12);
+	--bad-solid: oklch(0.62 0.19 15);
+	--info-bg: oklch(0.31 0.05 175);
+	--info-fg: oklch(0.88 0.07 175);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-accent-soft: var(--accent-soft);
+	--color-accent-soft-fg: var(--accent-soft-fg);
+	--color-ring: var(--ring);
+	--color-ink: var(--ink);
+	--color-ink-fg: var(--ink-fg);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	h1,
+	h2,
+	h3,
+	h4 {
+		font-family: var(--font-display);
+	}
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-200);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+	summary::-webkit-details-marker {
+		display: none;
+	}
+}
+
+@layer components {
+	/* Label kecil gaya katalog: monospace, huruf kapital, renggang. */
+	.label-mono {
+		font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+		font-size: 0.6875rem;
+		line-height: 1.2;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		font-variant-numeric: tabular-nums;
+	}
+	.num {
+		font-variant-numeric: tabular-nums;
+		font-feature-settings: 'tnum';
+	}
+	/* Tombol utama: bayangan berwarna koral. */
+	.shadow-coral {
+		box-shadow: 0 10px 20px -10px var(--glow);
+	}
+	/* Garis tepi kartu bergaya label cucian: sudut atas berlubang. */
+	.tag-hole::before {
+		content: '';
+		position: absolute;
+		top: 0.7rem;
+		right: 0.8rem;
+		width: 0.55rem;
+		height: 0.55rem;
+		border-radius: 999px;
+		background: var(--page);
+		box-shadow: inset 0 0 0 1.5px var(--line);
+	}
+}
+
+/* Disembunyikan sebentar saat bahasa tersimpan di luar bahasa prerender. Ada pengaman: tetap tampil setelah 1,2 dtk. */
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@keyframes drift {
+	0%,
+	100% {
+		transform: translateX(0);
+	}
+	50% {
+		transform: translateX(-24px);
+	}
+}
+.drift {
+	animation: drift 14s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

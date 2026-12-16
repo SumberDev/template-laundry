@@ -1,0 +1,701 @@
+{
+	"brand": {
+		"name": "Bilasku",
+		"tagline": "Buku nota laundry yang tidak basah kena air."
+	},
+	"meta": {
+		"description": "Bilasku mencatat nota, timbangan, tenggat, jemputan, dan kas harian untuk gerai laundry kiloan."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang",
+		"system": "Ikuti sistem",
+		"light": "Terang",
+		"dark": "Gelap"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"nav": {
+		"dashboard": "Laporan",
+		"orders": "Pesanan Laundry",
+		"services": "Layanan dan Tarif",
+		"customers": "Pelanggan",
+		"pickups": "Antar Jemput",
+		"cash": "Kas dan Laporan",
+		"settings": "Pengaturan"
+	},
+	"navbar": {
+		"logout": "Keluar",
+		"search": "Cari menu",
+		"noResult": "Tidak ada menu yang cocok."
+	},
+	"action": {
+		"save": "Simpan",
+		"saveChanges": "Simpan perubahan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus",
+		"view": "Lihat detail",
+		"print": "Cetak"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "Data {item} akan dihapus dari daftar. Tindakan ini tidak dapat dibatalkan."
+	},
+	"toast": {
+		"saved": "Perubahan berhasil disimpan.",
+		"created": "Data baru berhasil ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus.",
+		"exportStarted": "Laporan sedang disiapkan (demo)."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid, mis. 0812-3456-7890.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"integer": "Masukkan bilangan bulat 0 atau lebih.",
+		"agree": "Anda perlu menyetujui syarat layanan.",
+		"maxLength": "Maksimal {max} karakter."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"businessName": "Nama gerai laundry",
+		"phone": "Nomor telepon",
+		"address": "Alamat"
+	},
+	"table": {
+		"search": "Cari...",
+		"empty": "Tidak ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"status": {
+		"received": "Diterima",
+		"washing": "Dicuci",
+		"ironing": "Disetrika",
+		"ready": "Siap",
+		"pickedup": "Diambil",
+		"late": "Terlambat",
+		"scheduled": "Terjadwal",
+		"ontheway": "Di jalan",
+		"done": "Selesai",
+		"failed": "Gagal"
+	},
+	"payment": {
+		"cash": "Tunai",
+		"qris": "QRIS",
+		"transfer": "Transfer",
+		"deposit": "Saldo deposit"
+	},
+	"segment": {
+		"umum": "Umum",
+		"member": "Member",
+		"mitra": "Mitra"
+	},
+	"group": {
+		"kiloan": "Kiloan",
+		"ekspres": "Ekspres",
+		"satuan": "Satuan",
+		"tambahan": "Tambahan"
+	},
+	"unit": {
+		"kg": "kg",
+		"pcs": "helai",
+		"m2": "m2",
+		"pair": "pasang"
+	},
+	"dur": {
+		"hours": "{n} jam",
+		"days": "{n} hari"
+	},
+	"chart": {
+		"income": "Pemasukan harian",
+		"expense": "Pengeluaran harian"
+	},
+	"busy": {
+		"aria": "Peta panas jumlah nota masuk per jam, Senin sampai Minggu",
+		"days": {
+			"mon": "Sen",
+			"tue": "Sel",
+			"wed": "Rab",
+			"thu": "Kam",
+			"fri": "Jum",
+			"sat": "Sab",
+			"sun": "Min"
+		}
+	},
+	"error": {
+		"title": "Terjadi kesalahan",
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Halaman yang Anda cari tidak ada atau sudah dipindahkan.",
+		"home": "Kembali ke beranda"
+	},
+	"landing": {
+		"metaTitle": "Buku nota untuk laundry kiloan",
+		"nav": {
+			"index": "Indeks",
+			"spec": "Spesifikasi",
+			"busy": "Jam sibuk",
+			"price": "Tarif",
+			"faq": "Tanya jawab",
+			"login": "Masuk"
+		},
+		"hero": {
+			"meta": "Indeks modul",
+			"edition": "Edisi demo 2026",
+			"title": "Setiap kaus punya nomor nota. Setiap nota punya tenggat.",
+			"lead": "Bilasku mencatat timbangan, tenggat setrika, jemputan kurir, dan kas harian untuk gerai laundry kiloan yang paling ramai di Senin pagi.",
+			"cta": "Buka demo dasbor",
+			"cta2": "Lihat tarif",
+			"indexTitle": "Isi buku",
+			"page": "hlm."
+		},
+		"figure": {
+			"label": "Gbr. 1",
+			"scale": "Skala 1:8",
+			"aria": "Model tiga dimensi mesin cuci depan dengan drum berisi pakaian yang berputar",
+			"name": "Spesimen.",
+			"caption": "Mesin cuci depan 8 kg, tampak serong. Arahkan kursor ke bingkai dan drumnya berputar lebih cepat."
+		},
+		"modules": [
+			{
+				"code": "M01",
+				"name": "Pesanan Laundry",
+				"hint": "Nota, berat, tenggat, status",
+				"fn": "Nota keluar dari timbangan: berat, layanan, tenggat, dan status dari diterima sampai diambil.",
+				"note": "Nomor nota berurut. Layanan ekspres otomatis mendapat tenggat lebih pendek."
+			},
+			{
+				"code": "M02",
+				"name": "Layanan dan Tarif",
+				"hint": "Per kilo, per helai, per meter",
+				"fn": "Harga per kilo, per helai, atau per meter persegi. Kilat 3 jam, ekspres 6 jam, dan 24 jam punya tarif sendiri.",
+				"note": "Tarif diubah di satu tempat. Nota lama tetap memakai harga saat dibuat."
+			},
+			{
+				"code": "M03",
+				"name": "Pelanggan",
+				"hint": "Riwayat nota, saldo deposit",
+				"fn": "Siapa yang menitip kemeja kantor tiap Senin, dan berapa sisa deposit mereka.",
+				"note": "Saldo berkurang saat nota dilunasi dengan deposit. Pelanggan kost dan hotel ditandai sebagai mitra."
+			},
+			{
+				"code": "M04",
+				"name": "Antar Jemput",
+				"hint": "Jadwal kurir, alamat, rute",
+				"fn": "Jadwal tiap kurir urut menurut jam, lengkap dengan alamat dan pesan seperti titip di satpam.",
+				"note": "Jendela waktu satu jam. Jemputan yang gagal tetap tercatat dan bisa dijadwal ulang."
+			},
+			{
+				"code": "M05",
+				"name": "Kas dan Laporan",
+				"hint": "Masuk, keluar, laba harian",
+				"fn": "Setoran kasir, beli deterjen, token listrik, servis mesin. Laba harian tersusun dari catatan itu.",
+				"note": "Pengeluaran dibagi per kategori. Laporan pekan bisa dicetak untuk arsip."
+			}
+		],
+		"spec": {
+			"eyebrow": "Spesifikasi",
+			"title": "Lima modul. Masing-masing satu pekerjaan.",
+			"tech": "Catatan teknis"
+		},
+		"sample": {
+			"stagesAria": "Tahap pengerjaan nota",
+			"noteNota": "Noda kopi di kemeja putih. Pisahkan pakaian putih.",
+			"due": "Tenggat",
+			"dueValue": "Kamis, 12.00",
+			"total": "Total",
+			"perUnit": "Tarif",
+			"balance": "Saldo deposit",
+			"profitWeek": "Sisa kas 7 hari",
+			"kasAria": "Grafik batang pemasukan tujuh hari terakhir dengan satu penanda",
+			"kasNote": "Rabu pompa mesin cuci 2 diservis seharian. Pemasukan hari itu tinggal setengah."
+		},
+		"busy": {
+			"eyebrow": "Jam sibuk gerai",
+			"title": "Senin pagi, jam tujuh sampai sepuluh.",
+			"text": "Cucian akhir pekan datang bersamaan. Meja nota, timbangan, dan operator tetap sama, tetapi tenggat tidak boleh bergeser.",
+			"quote": "Senin lalu ada 47 nota sebelum jam sepuluh. Tidak ada yang tertukar, karena nomornya ikut ke kantong.",
+			"by": "Cerita fiktif: Bu Tari, gerai dua mesin di Sleman",
+			"low": "Sepi",
+			"high": "Ramai",
+			"sample": "Data contoh"
+		},
+		"price": {
+			"eyebrow": "Tarif",
+			"title": "Tiga ukuran gerai, satu tabel.",
+			"subtitle": "Harga contoh untuk template ini, bukan penawaran sungguhan.",
+			"caption": "Perbandingan paket Bilasku",
+			"feature": "Fitur",
+			"perMonth": "per bulan",
+			"yes": "Ada",
+			"no": "Tidak ada",
+			"note": "Harga contoh. Tanpa kontrak, bisa pindah paket kapan saja.",
+			"plans": [
+				{
+					"name": "Warung",
+					"price": "Rp 0",
+					"cta": "Coba demo"
+				},
+				{
+					"name": "Gerai",
+					"price": "Rp 149.000",
+					"cta": "Daftar gerai"
+				},
+				{
+					"name": "Jaringan",
+					"price": "Rp 399.000",
+					"cta": "Hubungi kami"
+				}
+			],
+			"rows": [
+				{
+					"group": "Nota dan layanan"
+				},
+				{
+					"label": "Nota per bulan",
+					"v": [
+						"100",
+						"Tanpa batas",
+						"Tanpa batas"
+					]
+				},
+				{
+					"label": "Daftar tarif kiloan dan satuan",
+					"v": [
+						"y",
+						"y",
+						"y"
+					]
+				},
+				{
+					"label": "Cetak nota thermal 58 mm",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"label": "Kabar status ke WhatsApp pelanggan",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"group": "Lapangan"
+				},
+				{
+					"label": "Pengguna (kasir, setrika, kurir)",
+					"v": [
+						"1",
+						"5",
+						"20"
+					]
+				},
+				{
+					"label": "Jadwal antar jemput",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"label": "Rute kurir harian",
+					"v": [
+						"n",
+						"n",
+						"y"
+					]
+				},
+				{
+					"label": "Jumlah cabang",
+					"v": [
+						"1",
+						"1",
+						"10"
+					]
+				},
+				{
+					"group": "Uang"
+				},
+				{
+					"label": "Deposit dan saldo member",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"label": "Kas harian dan laporan pekanan",
+					"v": [
+						"Ringkas",
+						"Lengkap",
+						"Gabungan cabang"
+					]
+				},
+				{
+					"label": "Ekspor ke spreadsheet",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"group": "Bantuan"
+				},
+				{
+					"label": "Dukungan",
+					"v": [
+						"Panduan",
+						"Chat jam kerja",
+						"Chat dan telepon"
+					]
+				}
+			]
+		},
+		"faq": {
+			"eyebrow": "Tanya jawab",
+			"title": "Yang sering ditanyakan pemilik laundry",
+			"subtitle": "Belum ada jawabannya? Tulis ke kontak di bagian bawah halaman.",
+			"items": [
+				{
+					"q": "Nota bisa dicetak di printer kasir kecil?",
+					"a": "Bisa. Tampilan nota dibuat untuk kertas thermal 58 mm, jadi muat di printer kasir yang lazim dipakai gerai kecil."
+				},
+				{
+					"q": "Dua pelanggan menitip cucian yang mirip, bagaimana mencegah tertukar?",
+					"a": "Tiap nota punya nomor sendiri dan catatan seperti noda atau kancing lepas. Nomor itu juga ditempel di kantong cucian."
+				},
+				{
+					"q": "Kurir tidak bertemu pelanggan, apa yang dicatat?",
+					"a": "Ubah status jemputan menjadi gagal dan tulis alasannya. Jadwal ulang dibuat dari baris yang sama."
+				},
+				{
+					"q": "Tarif ekspres bisa berbeda tiap hari?",
+					"a": "Tarif dipasang per layanan, bukan per hari. Untuk promo Senin, buat layanan terpisah lalu nonaktifkan setelahnya."
+				},
+				{
+					"q": "Pelanggan kost membayar akhir bulan, bisa?",
+					"a": "Bisa. Tandai sebagai mitra, biarkan nota belum lunas, lalu tagih sekaligus di akhir bulan."
+				},
+				{
+					"q": "Apakah ini aplikasi yang langsung bisa dipakai?",
+					"a": "Ini template demo statis dengan data contoh, tanpa server. Untuk dipakai sungguhan, sambungkan ke API Anda sendiri."
+				}
+			]
+		},
+		"footer": {
+			"menu": "Peta halaman",
+			"contact": "Hubungi gerai",
+			"fiction": "Alamat dan kontak fiktif untuk keperluan demo.",
+			"rights": "Bilasku. Template demo, semua data contoh.",
+			"credit": "Template oleh SumberDev"
+		}
+	},
+	"auth": {
+		"demoNote": "Halaman demo: tidak ada data yang dikirim ke server.",
+		"login": {
+			"title": "Masuk",
+			"subtitle": "Buka dasbor gerai. Kolom di bawah sudah terisi akun demo.",
+			"remember": "Ingat saya di perangkat ini",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"noAccount": "Belum punya akun?",
+			"register": "Daftar",
+			"success": "Berhasil masuk. Selamat bekerja!"
+		},
+		"register": {
+			"title": "Daftarkan gerai",
+			"subtitle": "Isi data gerai Anda. Ini demo, jadi tidak ada akun yang benar-benar dibuat.",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya setuju dengan syarat layanan demo ini.",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun demo dibuat."
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"subtitle": "Masukkan email akun Anda. Kami akan mengirim tautan untuk mengatur ulang kata sandi.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Periksa email Anda",
+			"sentText": "Jika {email} terdaftar, tautan pengaturan ulang sudah dikirim."
+		},
+		"nota": {
+			"label": "Nota akses gerai",
+			"serial": "Seri LD-0412-A",
+			"stamp": "DEMO",
+			"stampSub": "Data contoh",
+			"tear": "Gunting di garis ini",
+			"copy": "Lembar kasir"
+		}
+	},
+	"dash": {
+		"eyebrow": "Laporan pekanan",
+		"period": "{from} sampai {to}",
+		"summary": "Ringkasan tertulis",
+		"headline": {
+			"up": "Pekan ini kas naik {pct}, dan Senin memegang rekor.",
+			"down": "Pekan ini kas turun {pct}, tapi cucian tetap ramai."
+		},
+		"byline": "Disusun dari catatan kasir dan nota. Data contoh.",
+		"lead": {
+			"up": "Pemasukan pekan ini {income}, naik {pct} dari pekan lalu ({prev}). Setelah pengeluaran {expense}, sisa kas {profit}.",
+			"down": "Pemasukan pekan ini {income}, turun {pct} dari pekan lalu ({prev}). Setelah pengeluaran {expense}, sisa kas {profit}."
+		},
+		"p2": "Dalam 28 hari terakhir, hari terbaik jatuh pada {peakDay} dengan {peakAmount}, saat cucian akhir pekan datang bersamaan. Hari terendah {lowDay} dengan {lowAmount}, sebab pompa mesin cuci 2 diservis seharian dan sebagian ekspres terpaksa dialihkan.",
+		"p3": "Tercatat {nota} nota, kira-kira {kg} kg cucian kiloan. Ada {late} nota yang lewat tenggat dan {waiting} nota siap tetapi belum diambil lebih dari tiga hari.",
+		"fig1": {
+			"label": "Gbr. 1",
+			"title": "Pemasukan harian, 28 hari terakhir",
+			"legend": "Hari Minggu digambar lebih pucat",
+			"aria": "Grafik batang pemasukan harian 28 hari terakhir dengan garis pengeluaran dan tiga penanda bernomor"
+		},
+		"notes": {
+			"1": {
+				"title": "Puncak",
+				"text": "{peakDay}: {peakAmount}. Cucian akhir pekan dan antaran kost datang bersamaan."
+			},
+			"2": {
+				"title": "Penurunan",
+				"text": "{lowDay}: {lowAmount}. Pompa mesin cuci 2 diservis, biayanya {lowCost} masuk pengeluaran hari itu."
+			},
+			"3": {
+				"title": "Catatan",
+				"text": "{sunday}: {sundayAmount}. Minggu selalu paling sepi, rata-ratanya {sundayAvg}."
+			}
+		},
+		"fig2": {
+			"label": "Gbr. 2",
+			"title": "Jam sibuk penerimaan nota",
+			"text": "Senin pagi paling padat. Jumat sore dan Minggu sore menyusul, saat orang pulang dari luar kota. Jadwalkan operator setrika masuk lebih awal di hari-hari itu."
+		},
+		"watch": {
+			"label": "Perlu dipantau",
+			"title": "Nota yang tertahan",
+			"all": "Buka daftar pesanan",
+			"reason": "Keterangan",
+			"late": "Lewat tenggat",
+			"waiting": "Belum diambil"
+		}
+	},
+	"orders": {
+		"title": "Pesanan Laundry",
+		"subtitle": "Nota masuk dari timbangan sampai diambil. Geser tahap dengan tombol panah ganda.",
+		"add": "Nota baru",
+		"edit": "Ubah nota",
+		"formHint": "Catat berat atau jumlah, layanan, dan status. Total dihitung dari tarif layanan.",
+		"search": "Cari nota, pelanggan, atau layanan",
+		"all": "Semua",
+		"filterStatus": "Filter tahap nota",
+		"empty": "Belum ada nota yang cocok.",
+		"viaPickup": "jemput",
+		"paid": "Lunas",
+		"unpaid": "Belum lunas",
+		"advance": "Lanjut ke tahap berikutnya",
+		"advanced": "Nota {id} sekarang berstatus {status}.",
+		"qty": "Jumlah ({unit})",
+		"estimate": "Perkiraan total",
+		"note": "Catatan nota",
+		"markPaid": "Tandai sudah dibayar",
+		"col": {
+			"id": "Nota",
+			"customer": "Pelanggan",
+			"service": "Layanan",
+			"due": "Tenggat",
+			"status": "Status",
+			"total": "Total",
+			"payment": "Pembayaran"
+		}
+	},
+	"services": {
+		"title": "Layanan dan Tarif",
+		"subtitle": "Tarif per kilo, per helai, atau per meter persegi. Nota lama tetap memakai harga saat dibuat.",
+		"add": "Layanan baru",
+		"edit": "Ubah layanan",
+		"formHint": "Tentukan satuan, tarif, dan lama pengerjaan. Tenggat nota dihitung dari sini.",
+		"search": "Cari layanan",
+		"all": "Semua",
+		"filterGroup": "Filter kelompok layanan",
+		"empty": "Belum ada layanan yang cocok.",
+		"addon": "Tambahan",
+		"on": "Aktif",
+		"off": "Nonaktif",
+		"hoursLabel": "Lama pengerjaan (jam)",
+		"hoursHint": "Isi 0 untuk layanan tambahan.",
+		"activeLabel": "Layanan aktif",
+		"activeHint": "Layanan nonaktif tidak muncul di nota baru.",
+		"col": {
+			"name": "Layanan",
+			"group": "Kelompok",
+			"price": "Tarif",
+			"duration": "Pengerjaan",
+			"status": "Status",
+			"unit": "Satuan"
+		},
+		"calc": {
+			"title": "Kalkulator tarif",
+			"hint": "Hitung cepat di depan pelanggan.",
+			"service": "Layanan",
+			"qty": "Jumlah ({unit})",
+			"perfume": "Tambah pewangi premium",
+			"total": "Perkiraan total"
+		}
+	},
+	"customers": {
+		"title": "Pelanggan",
+		"subtitle": "Data pelanggan, riwayat nota, dan saldo deposit member.",
+		"add": "Pelanggan baru",
+		"edit": "Ubah pelanggan",
+		"formHint": "Nomor telepon dipakai untuk kabar status nota.",
+		"phoneHint": "Format 08xx-xxxx-xxxx.",
+		"search": "Cari nama, telepon, atau alamat",
+		"all": "Semua",
+		"filterSegment": "Filter jenis pelanggan",
+		"empty": "Belum ada pelanggan yang cocok.",
+		"balance": "Saldo deposit",
+		"topupLabel": "Isi deposit (Rp)",
+		"topup": "Isi saldo",
+		"topupMin": "Minimal Rp 10.000.",
+		"topupDone": "Saldo deposit bertambah.",
+		"history": "Nota terakhir",
+		"noHistory": "Belum ada nota.",
+		"col": {
+			"name": "Pelanggan",
+			"segment": "Jenis",
+			"deposit": "Saldo deposit",
+			"orders": "Nota",
+			"last": "Nota terakhir"
+		}
+	},
+	"pickup": {
+		"title": "Antar Jemput",
+		"subtitle": "Rute kurir hari ini dan seluruh jadwal jemputan serta antaran.",
+		"add": "Jadwal baru",
+		"edit": "Ubah jadwal",
+		"formHint": "Pilih pelanggan, jam, dan kurir. Alamat diambil dari data pelanggan.",
+		"routesToday": "Rute hari ini",
+		"stops": "{n} perhentian",
+		"go": "Berangkat",
+		"finish": "Selesai",
+		"noStops": "Tidak ada perhentian hari ini.",
+		"advanced": "Jadwal {id} sekarang berstatus {status}.",
+		"allTitle": "Semua jadwal",
+		"filterDay": "Filter hari",
+		"all": "Semua",
+		"search": "Cari pelanggan, alamat, atau kurir",
+		"empty": "Belum ada jadwal yang cocok.",
+		"day": {
+			"yesterday": "Kemarin",
+			"today": "Hari ini",
+			"tomorrow": "Besok"
+		},
+		"type": {
+			"pickup": "Jemput",
+			"dropoff": "Antar"
+		},
+		"col": {
+			"when": "Waktu",
+			"customer": "Pelanggan",
+			"type": "Jenis",
+			"courier": "Kurir",
+			"status": "Status",
+			"day": "Hari",
+			"hour": "Jam",
+			"note": "Pesan untuk kurir"
+		}
+	},
+	"cash": {
+		"title": "Kas dan Laporan",
+		"subtitle": "Pemasukan, pengeluaran, dan laba harian gerai.",
+		"add": "Catat kas",
+		"edit": "Ubah catatan kas",
+		"formHint": "Catat uang masuk atau keluar beserta keterangannya.",
+		"chart": {
+			"title": "Kas 28 hari terakhir",
+			"sub": "Masuk {income}, keluar {expense}, sisa {profit}",
+			"aria": "Grafik batang pemasukan harian dengan garis pengeluaran, 28 hari terakhir"
+		},
+		"donut": {
+			"title": "Ke mana uang keluar",
+			"sub": "Pengeluaran menurut kategori",
+			"center": "Total keluar",
+			"aria": "Diagram donat pengeluaran menurut kategori"
+		},
+		"ledger": "Buku kas",
+		"all": "Semua",
+		"in": "Pemasukan",
+		"out": "Pengeluaran",
+		"filterKind": "Filter jenis catatan kas",
+		"search": "Cari keterangan atau kategori",
+		"empty": "Belum ada catatan yang cocok.",
+		"col": {
+			"date": "Tanggal",
+			"category": "Kategori",
+			"note": "Keterangan",
+			"method": "Cara bayar",
+			"amount": "Jumlah",
+			"type": "Jenis"
+		},
+		"cat": {
+			"cucian": "Setoran cucian",
+			"deposit": "Isi deposit",
+			"deterjen": "Deterjen",
+			"listrik": "Listrik",
+			"air": "Air",
+			"gaji": "Gaji",
+			"bensin": "Bensin kurir",
+			"servis": "Servis mesin",
+			"plastik": "Plastik dan hanger"
+		}
+	},
+	"settings": {
+		"title": "Pengaturan",
+		"subtitle": "Profil gerai, tampilan, dan pengingat.",
+		"profile": "Profil gerai",
+		"profileHint": "Tampil di kepala nota dan laporan.",
+		"role": "Pemilik gerai",
+		"shop": "Nama gerai",
+		"appearance": "Tampilan",
+		"theme": "Tema",
+		"language": "Bahasa",
+		"notifications": "Pengingat",
+		"notificationsHint": "Pilih kabar yang ingin Anda terima.",
+		"n": {
+			"late": "Nota lewat tenggat",
+			"ready": "Nota siap diambil",
+			"pickup": "Jemputan gagal",
+			"weekly": "Ringkasan laporan pekanan"
+		}
+	}
+}

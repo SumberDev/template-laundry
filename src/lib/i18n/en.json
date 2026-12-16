@@ -1,0 +1,701 @@
+{
+	"brand": {
+		"name": "Bilasku",
+		"tagline": "A laundry ledger that never gets wet."
+	},
+	"meta": {
+		"description": "Bilasku keeps tickets, weights, due times, courier runs, and daily cash for a pay-by-the-kilo laundry shop."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Ganti bahasa ke Indonesia",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode",
+		"system": "Follow system",
+		"light": "Light",
+		"dark": "Dark"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"nav": {
+		"dashboard": "Report",
+		"orders": "Laundry Orders",
+		"services": "Services and Rates",
+		"customers": "Customers",
+		"pickups": "Pickup and Delivery",
+		"cash": "Cash and Reports",
+		"settings": "Settings"
+	},
+	"navbar": {
+		"logout": "Log out",
+		"search": "Search menu",
+		"noResult": "No matching menu."
+	},
+	"action": {
+		"save": "Save",
+		"saveChanges": "Save changes",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete",
+		"view": "View details",
+		"print": "Print"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this entry?",
+		"deleteText": "{item} will be removed from the list. This cannot be undone."
+	},
+	"toast": {
+		"saved": "Changes saved.",
+		"created": "New entry added.",
+		"updated": "Entry updated.",
+		"deleted": "Entry deleted.",
+		"exportStarted": "Your report is being prepared (demo)."
+	},
+	"validation": {
+		"required": "This field is required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid phone number, e.g. 0812-3456-7890.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number greater than zero.",
+		"integer": "Enter a whole number, 0 or more.",
+		"agree": "You need to accept the terms of service.",
+		"maxLength": "At most {max} characters."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"businessName": "Laundry shop name",
+		"phone": "Phone number",
+		"address": "Address"
+	},
+	"table": {
+		"search": "Search...",
+		"empty": "Nothing matches.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions"
+	},
+	"status": {
+		"received": "Received",
+		"washing": "Washing",
+		"ironing": "Ironing",
+		"ready": "Ready",
+		"pickedup": "Picked up",
+		"late": "Overdue",
+		"scheduled": "Scheduled",
+		"ontheway": "On the way",
+		"done": "Done",
+		"failed": "Failed"
+	},
+	"payment": {
+		"cash": "Cash",
+		"qris": "QRIS",
+		"transfer": "Transfer",
+		"deposit": "Deposit balance"
+	},
+	"segment": {
+		"umum": "Walk-in",
+		"member": "Member",
+		"mitra": "Partner"
+	},
+	"group": {
+		"kiloan": "By the kilo",
+		"ekspres": "Express",
+		"satuan": "Per piece",
+		"tambahan": "Add-ons"
+	},
+	"unit": {
+		"kg": "kg",
+		"pcs": "pc",
+		"m2": "m2",
+		"pair": "pair"
+	},
+	"dur": {
+		"hours": "{n} h",
+		"days": "{n} d"
+	},
+	"chart": {
+		"income": "Daily income",
+		"expense": "Daily expenses"
+	},
+	"busy": {
+		"aria": "Heat map of tickets received per hour, Monday to Sunday",
+		"days": {
+			"mon": "Mon",
+			"tue": "Tue",
+			"wed": "Wed",
+			"thu": "Thu",
+			"fri": "Fri",
+			"sat": "Sat",
+			"sun": "Sun"
+		}
+	},
+	"error": {
+		"title": "Something went wrong",
+		"notFound": "Page not found",
+		"description": "The page you are looking for does not exist or has moved.",
+		"home": "Back to home"
+	},
+	"landing": {
+		"metaTitle": "A ticket book for pay-by-the-kilo laundries",
+		"nav": {
+			"index": "Index",
+			"spec": "Specs",
+			"busy": "Rush hours",
+			"price": "Rates",
+			"faq": "Questions",
+			"login": "Log in"
+		},
+		"hero": {
+			"meta": "Module index",
+			"edition": "Demo edition 2026",
+			"title": "Every shirt has a ticket number. Every ticket has a due time.",
+			"lead": "Bilasku keeps weights, ironing deadlines, courier runs, and daily cash for laundry shops that charge by the kilo and get slammed on Monday mornings.",
+			"cta": "Open the demo dashboard",
+			"cta2": "See the rates",
+			"indexTitle": "Contents",
+			"page": "p."
+		},
+		"figure": {
+			"label": "Fig. 1",
+			"scale": "Scale 1:8",
+			"aria": "Three-dimensional model of a front-loading washing machine with a spinning drum full of clothes",
+			"name": "Specimen.",
+			"caption": "Front-loading washer, 8 kg, three-quarter view. Move the cursor over the frame and the drum spins faster."
+		},
+		"modules": [
+			{
+				"code": "M01",
+				"name": "Laundry Orders",
+				"hint": "Tickets, weight, due time, status",
+				"fn": "A ticket leaves the scale with weight, service, due time, and a status that runs from received to picked up.",
+				"note": "Ticket numbers run in sequence. Express services get a shorter due time automatically."
+			},
+			{
+				"code": "M02",
+				"name": "Services and Rates",
+				"hint": "Per kilo, per piece, per metre",
+				"fn": "Prices per kilo, per piece, or per square metre. The 3-hour rush, 6-hour, and 24-hour express services each have their own rate.",
+				"note": "Change a rate in one place. Old tickets keep the price they were written at."
+			},
+			{
+				"code": "M03",
+				"name": "Customers",
+				"hint": "Ticket history, deposit balance",
+				"fn": "Who drops off office shirts every Monday, and how much deposit they have left.",
+				"note": "The balance drops when a ticket is paid from deposit. Boarding houses and hotels are marked as partners."
+			},
+			{
+				"code": "M04",
+				"name": "Pickup and Delivery",
+				"hint": "Courier schedule, address, route",
+				"fn": "Each courier's runs in time order, with addresses and notes such as leave it with the guard.",
+				"note": "One-hour windows. A failed pickup stays on record and can be rescheduled."
+			},
+			{
+				"code": "M05",
+				"name": "Cash and Reports",
+				"hint": "In, out, daily profit",
+				"fn": "Till takings, detergent, electricity tokens, machine repairs. Daily profit is built from those entries.",
+				"note": "Expenses are split by category. The weekly report can be printed for the files."
+			}
+		],
+		"spec": {
+			"eyebrow": "Specifications",
+			"title": "Five modules. One job each.",
+			"tech": "Technical note"
+		},
+		"sample": {
+			"stagesAria": "Ticket progress stages",
+			"noteNota": "Coffee stain on the white shirt. Keep the whites separate.",
+			"due": "Due",
+			"dueValue": "Thu, 12:00",
+			"total": "Total",
+			"perUnit": "Rate",
+			"balance": "Deposit balance",
+			"profitWeek": "7-day cash left",
+			"kasAria": "Bar chart of income over the last seven days with one marker",
+			"kasNote": "On Wednesday the pump on washer 2 was repaired all day. Income that day was cut in half."
+		},
+		"busy": {
+			"eyebrow": "Shop rush hours",
+			"title": "Monday morning, seven to ten.",
+			"text": "The weekend's laundry arrives all at once. The ticket desk, the scale, and the staff stay the same, but due times cannot slip.",
+			"quote": "Last Monday we wrote 47 tickets before ten. Nothing got mixed up, because the number travels with the bag.",
+			"by": "Fictional story: Bu Tari, a two-machine shop in Sleman",
+			"low": "Quiet",
+			"high": "Busy",
+			"sample": "Sample data"
+		},
+		"price": {
+			"eyebrow": "Rates",
+			"title": "Three shop sizes, one table.",
+			"subtitle": "Sample prices for this template, not a real offer.",
+			"caption": "Bilasku plan comparison",
+			"feature": "Feature",
+			"perMonth": "per month",
+			"yes": "Included",
+			"no": "Not included",
+			"note": "Sample prices. No contract, switch plans any time.",
+			"plans": [
+				{
+					"name": "Stall",
+					"price": "Rp 0",
+					"cta": "Try the demo"
+				},
+				{
+					"name": "Shop",
+					"price": "Rp 149.000",
+					"cta": "Sign up your shop"
+				},
+				{
+					"name": "Network",
+					"price": "Rp 399.000",
+					"cta": "Contact us"
+				}
+			],
+			"rows": [
+				{
+					"group": "Tickets and services"
+				},
+				{
+					"label": "Tickets per month",
+					"v": [
+						"100",
+						"Unlimited",
+						"Unlimited"
+					]
+				},
+				{
+					"label": "Rate list for kilo and piece services",
+					"v": [
+						"y",
+						"y",
+						"y"
+					]
+				},
+				{
+					"label": "58 mm thermal ticket printing",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"label": "Status updates to the customer by WhatsApp",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"group": "Field work"
+				},
+				{
+					"label": "Users (counter, ironing, courier)",
+					"v": [
+						"1",
+						"5",
+						"20"
+					]
+				},
+				{
+					"label": "Pickup and delivery schedule",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"label": "Daily courier routes",
+					"v": [
+						"n",
+						"n",
+						"y"
+					]
+				},
+				{
+					"label": "Branches",
+					"v": [
+						"1",
+						"1",
+						"10"
+					]
+				},
+				{
+					"group": "Money"
+				},
+				{
+					"label": "Member deposits and balances",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"label": "Daily cash and weekly reports",
+					"v": [
+						"Summary",
+						"Full",
+						"All branches combined"
+					]
+				},
+				{
+					"label": "Spreadsheet export",
+					"v": [
+						"n",
+						"y",
+						"y"
+					]
+				},
+				{
+					"group": "Help"
+				},
+				{
+					"label": "Support",
+					"v": [
+						"Guides",
+						"Chat in work hours",
+						"Chat and phone"
+					]
+				}
+			]
+		},
+		"faq": {
+			"eyebrow": "Questions",
+			"title": "What laundry owners ask most",
+			"subtitle": "Not answered here? Write to the contact at the bottom of the page.",
+			"items": [
+				{
+					"q": "Can tickets print on a small receipt printer?",
+					"a": "Yes. The ticket layout is made for 58 mm thermal paper, so it fits the receipt printers small shops usually own."
+				},
+				{
+					"q": "Two customers drop off similar laundry. How do we avoid mix-ups?",
+					"a": "Every ticket has its own number plus notes such as stains or loose buttons. The same number goes on the laundry bag."
+				},
+				{
+					"q": "The courier could not meet the customer. What do we record?",
+					"a": "Set the pickup status to failed and write the reason. Reschedule from the same row."
+				},
+				{
+					"q": "Can express rates change from day to day?",
+					"a": "Rates belong to a service, not a day. For a Monday promo, create a separate service and switch it off afterwards."
+				},
+				{
+					"q": "A boarding house pays at the end of the month. Is that possible?",
+					"a": "Yes. Mark them as a partner, leave the tickets unpaid, and bill everything at month end."
+				},
+				{
+					"q": "Is this an app I can use right away?",
+					"a": "This is a static demo template with sample data and no server. To use it for real, connect it to your own API."
+				}
+			]
+		},
+		"footer": {
+			"menu": "Site map",
+			"contact": "Contact the shop",
+			"fiction": "Fictional address and contact details for demo purposes.",
+			"rights": "Bilasku. Demo template, all data is sample data.",
+			"credit": "Template by SumberDev"
+		}
+	},
+	"auth": {
+		"demoNote": "Demo page: nothing is sent to a server.",
+		"login": {
+			"title": "Log in",
+			"subtitle": "Open the shop dashboard. The fields below already hold the demo account.",
+			"remember": "Remember me on this device",
+			"forgot": "Forgot password?",
+			"submit": "Log in",
+			"noAccount": "No account yet?",
+			"register": "Sign up",
+			"success": "Logged in. Have a good shift!"
+		},
+		"register": {
+			"title": "Register your shop",
+			"subtitle": "Fill in your shop details. This is a demo, so no account is actually created.",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I accept the terms of service of this demo.",
+			"submit": "Create account",
+			"haveAccount": "Already have an account?",
+			"login": "Log in",
+			"success": "Demo account created."
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"subtitle": "Enter your account email. We will send a link to reset your password.",
+			"submit": "Send link",
+			"back": "Back to log in",
+			"sentTitle": "Check your email",
+			"sentText": "If {email} is registered, a reset link has been sent."
+		},
+		"nota": {
+			"label": "Shop access slip",
+			"serial": "Serial LD-0412-A",
+			"stamp": "DEMO",
+			"stampSub": "Sample data",
+			"tear": "Tear along this line",
+			"copy": "Cashier copy"
+		}
+	},
+	"dash": {
+		"eyebrow": "Weekly report",
+		"period": "{from} to {to}",
+		"summary": "Written summary",
+		"headline": {
+			"up": "Cash is up {pct} this week, and Monday set the record.",
+			"down": "Cash is down {pct} this week, yet the laundry kept coming."
+		},
+		"byline": "Compiled from till records and tickets. Sample data.",
+		"lead": {
+			"up": "Income this week was {income}, up {pct} on last week ({prev}). After {expense} in expenses, {profit} is left in cash.",
+			"down": "Income this week was {income}, down {pct} on last week ({prev}). After {expense} in expenses, {profit} is left in cash."
+		},
+		"p2": "Over the last 28 days the best day was {peakDay} at {peakAmount}, when the weekend's laundry arrived together. The lowest was {lowDay} at {lowAmount}, because the pump on washer 2 was repaired all day and some express jobs had to be redirected.",
+		"p3": "We wrote {nota} tickets, roughly {kg} kg of by-the-kilo laundry. {late} tickets ran past their due time and {waiting} are ready but have waited more than three days for pickup.",
+		"fig1": {
+			"label": "Fig. 1",
+			"title": "Daily income, last 28 days",
+			"legend": "Sundays are drawn paler",
+			"aria": "Bar chart of daily income over the last 28 days with an expense line and three numbered markers"
+		},
+		"notes": {
+			"1": {
+				"title": "Peak",
+				"text": "{peakDay}: {peakAmount}. Weekend laundry and the boarding house drop-offs arrived together."
+			},
+			"2": {
+				"title": "Dip",
+				"text": "{lowDay}: {lowAmount}. Washer 2's pump was repaired, and the {lowCost} bill went into that day's expenses."
+			},
+			"3": {
+				"title": "Note",
+				"text": "{sunday}: {sundayAmount}. Sunday is always the quietest, averaging {sundayAvg}."
+			}
+		},
+		"fig2": {
+			"label": "Fig. 2",
+			"title": "Rush hours for incoming tickets",
+			"text": "Monday morning is the busiest. Friday and Sunday evenings follow, when people return from out of town. Schedule the ironing staff earlier on those days."
+		},
+		"watch": {
+			"label": "Needs attention",
+			"title": "Tickets that are stuck",
+			"all": "Open the order list",
+			"reason": "Reason",
+			"late": "Past due",
+			"waiting": "Not collected"
+		}
+	},
+	"orders": {
+		"title": "Laundry Orders",
+		"subtitle": "Tickets from the scale to pickup. Move a ticket forward with the double-arrow button.",
+		"add": "New ticket",
+		"edit": "Edit ticket",
+		"formHint": "Record weight or count, service, and status. The total comes from the service rate.",
+		"search": "Search ticket, customer, or service",
+		"all": "All",
+		"filterStatus": "Filter by ticket stage",
+		"empty": "No tickets match.",
+		"viaPickup": "pickup",
+		"paid": "Paid",
+		"unpaid": "Unpaid",
+		"advance": "Move to the next stage",
+		"advanced": "Ticket {id} is now {status}.",
+		"qty": "Amount ({unit})",
+		"estimate": "Estimated total",
+		"note": "Ticket note",
+		"markPaid": "Mark as paid",
+		"col": {
+			"id": "Ticket",
+			"customer": "Customer",
+			"service": "Service",
+			"due": "Due",
+			"status": "Status",
+			"total": "Total",
+			"payment": "Payment"
+		}
+	},
+	"services": {
+		"title": "Services and Rates",
+		"subtitle": "Rates per kilo, per piece, or per square metre. Old tickets keep the price they were written at.",
+		"add": "New service",
+		"edit": "Edit service",
+		"formHint": "Set the unit, rate, and turnaround. Ticket due times are calculated from this.",
+		"search": "Search services",
+		"all": "All",
+		"filterGroup": "Filter by service group",
+		"empty": "No services match.",
+		"addon": "Add-on",
+		"on": "Active",
+		"off": "Inactive",
+		"hoursLabel": "Turnaround (hours)",
+		"hoursHint": "Enter 0 for add-on services.",
+		"activeLabel": "Service is active",
+		"activeHint": "Inactive services do not appear on new tickets.",
+		"col": {
+			"name": "Service",
+			"group": "Group",
+			"price": "Rate",
+			"duration": "Turnaround",
+			"status": "Status",
+			"unit": "Unit"
+		},
+		"calc": {
+			"title": "Rate calculator",
+			"hint": "Quote quickly at the counter.",
+			"service": "Service",
+			"qty": "Amount ({unit})",
+			"perfume": "Add premium fragrance",
+			"total": "Estimated total"
+		}
+	},
+	"customers": {
+		"title": "Customers",
+		"subtitle": "Customer records, ticket history, and member deposit balances.",
+		"add": "New customer",
+		"edit": "Edit customer",
+		"formHint": "The phone number is used for ticket status updates.",
+		"phoneHint": "Format 08xx-xxxx-xxxx.",
+		"search": "Search name, phone, or address",
+		"all": "All",
+		"filterSegment": "Filter by customer type",
+		"empty": "No customers match.",
+		"balance": "Deposit balance",
+		"topupLabel": "Top-up amount (Rp)",
+		"topup": "Top up",
+		"topupMin": "At least Rp 10.000.",
+		"topupDone": "Deposit balance increased.",
+		"history": "Latest tickets",
+		"noHistory": "No tickets yet.",
+		"col": {
+			"name": "Customer",
+			"segment": "Type",
+			"deposit": "Deposit balance",
+			"orders": "Tickets",
+			"last": "Last ticket"
+		}
+	},
+	"pickup": {
+		"title": "Pickup and Delivery",
+		"subtitle": "Today's courier routes and the full schedule of pickups and deliveries.",
+		"add": "New run",
+		"edit": "Edit run",
+		"formHint": "Choose the customer, hour, and courier. The address comes from the customer record.",
+		"routesToday": "Today's routes",
+		"stops": "{n} stops",
+		"go": "Set off",
+		"finish": "Finish",
+		"noStops": "No stops today.",
+		"advanced": "Run {id} is now {status}.",
+		"allTitle": "Full schedule",
+		"filterDay": "Filter by day",
+		"all": "All",
+		"search": "Search customer, address, or courier",
+		"empty": "No runs match.",
+		"day": {
+			"yesterday": "Yesterday",
+			"today": "Today",
+			"tomorrow": "Tomorrow"
+		},
+		"type": {
+			"pickup": "Pickup",
+			"dropoff": "Delivery"
+		},
+		"col": {
+			"when": "When",
+			"customer": "Customer",
+			"type": "Type",
+			"courier": "Courier",
+			"status": "Status",
+			"day": "Day",
+			"hour": "Hour",
+			"note": "Note for the courier"
+		}
+	},
+	"cash": {
+		"title": "Cash and Reports",
+		"subtitle": "Income, expenses, and daily profit for the shop.",
+		"add": "Add entry",
+		"edit": "Edit entry",
+		"formHint": "Record money in or out with a short description.",
+		"chart": {
+			"title": "Cash, last 28 days",
+			"sub": "In {income}, out {expense}, left {profit}",
+			"aria": "Bar chart of daily income with an expense line, last 28 days"
+		},
+		"donut": {
+			"title": "Where the money goes",
+			"sub": "Expenses by category",
+			"center": "Total out",
+			"aria": "Donut chart of expenses by category"
+		},
+		"ledger": "Cash book",
+		"all": "All",
+		"in": "Income",
+		"out": "Expenses",
+		"filterKind": "Filter by entry type",
+		"search": "Search description or category",
+		"empty": "No entries match.",
+		"col": {
+			"date": "Date",
+			"category": "Category",
+			"note": "Description",
+			"method": "Paid by",
+			"amount": "Amount",
+			"type": "Type"
+		},
+		"cat": {
+			"cucian": "Till takings",
+			"deposit": "Deposit top-up",
+			"deterjen": "Detergent",
+			"listrik": "Electricity",
+			"air": "Water",
+			"gaji": "Wages",
+			"bensin": "Courier fuel",
+			"servis": "Machine repair",
+			"plastik": "Bags and hangers"
+		}
+	},
+	"settings": {
+		"title": "Settings",
+		"subtitle": "Shop profile, appearance, and reminders.",
+		"profile": "Shop profile",
+		"profileHint": "Shown on ticket headers and reports.",
+		"role": "Shop owner",
+		"shop": "Shop name",
+		"appearance": "Appearance",
+		"theme": "Theme",
+		"language": "Language",
+		"notifications": "Reminders",
+		"notificationsHint": "Choose which updates you want to receive.",
+		"n": {
+			"late": "Tickets past their due time",
+			"ready": "Tickets ready for pickup",
+			"pickup": "Failed pickups",
+			"weekly": "Weekly report summary"
+		}
+	}
+}
